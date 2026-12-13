@@ -1,0 +1,27 @@
+{
+  "rows":65543,
+  "columns":13,
+  "duplicate_rows":0,
+  "missing_values":{
+    "review_text":0,
+    "review_date":0,
+    "review_id":0,
+    "product_name":0,
+    "product_category":0,
+    "product_variant":38794,
+    "product_price":0,
+    "product_url":0,
+    "product_id":0,
+    "rating":0,
+    "sold_count":0,
+    "shop_id":0,
+    "sentiment_label":0,
+    "review_length":0
+  },
+  "unique_products":5521,
+  "unique_shops":856,
+  "unique_categories":6,
+  "date_min":"2015-11-18",
+  "date_max":"2025-12-12",
+  "mean_review_length":78.5614329524
+}
